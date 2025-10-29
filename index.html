@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Asteria - The Ultimate Astrophotography Planning App">
+    <title>Asteria | Astrophotography Planning Reimagined</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">Asteria</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#planning" class="nav-link">Planning</a></li>
+                <li><a href="#ar" class="nav-link">AR Tools</a></li>
+                <li><a href="#download" class="nav-link nav-cta">Get Started</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="stars" id="stars"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-icon">🌟</span>
+                <span>Your Creative Partner for the Night Sky</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Master the Art of</span>
+                <span class="title-highlight">Astrophotography</span>
+            </h1>
+            <p class="hero-subtitle">
+                Plan, visualize, and capture stunning celestial images with intelligent target scoring,
+                AR-powered horizon scanning, and precision field-of-view framing.
+            </p>
+            <div class="hero-buttons">
+                <a href="#download" class="btn btn-primary">
+                    <span>Start Planning</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#features" class="btn btn-secondary">
+                    <span>Explore Features</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-value">1000+</div>
+                    <div class="stat-label">Deep Sky Objects</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">Real-time</div>
+                    <div class="stat-label">Ephemeris Engine</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">AR</div>
+                    <div class="stat-label">Horizon Mapping</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="mockup-container">
+                <div class="mockup-glow"></div>
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="app-preview">
+                            <div class="preview-sky">
+                                <div class="preview-stars"></div>
+                                <div class="preview-target"></div>
+                                <div class="preview-fov"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Powerful Capabilities</span>
+                <h2 class="section-title">Everything You Need to Plan the Perfect Shot</h2>
+                <p class="section-subtitle">Advanced algorithms and intuitive design meet to transform complex astrophotography planning into a seamless creative experience.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="5" y="5" width="30" height="30" rx="4" stroke="url(#grad1)" stroke-width="2"/>
+                            <circle cx="20" cy="20" r="3" fill="url(#grad1)"/>
+                            <defs>
+                                <linearGradient id="grad1" x1="5" y1="5" x2="35" y2="35">
+                                    <stop offset="0%" stop-color="#8B5CF6"/>
+                                    <stop offset="100%" stop-color="#EC4899"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Field of View Framing</h3>
+                    <p class="feature-description">
+                        See exactly how your camera and lens will frame any celestial target. Rotate, zoom, and compose the perfect shot before you even step outside.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 8L23 17H32L25 23L28 32L20 26L12 32L15 23L8 17H17L20 8Z" stroke="url(#grad2)" stroke-width="2" fill="none"/>
+                            <defs>
+                                <linearGradient id="grad2" x1="8" y1="8" x2="32" y2="32">
+                                    <stop offset="0%" stop-color="#06B6D4"/>
+                                    <stop offset="100%" stop-color="#3B82F6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Intelligent Target Scoring</h3>
+                    <p class="feature-description">
+                        Our proprietary algorithm ranks targets based on visibility, altitude, moon separation, and optimal framing for your specific equipment setup.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M8 20H32M20 8V32M12 12L28 28M28 12L12 28" stroke="url(#grad3)" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="15" stroke="url(#grad3)" stroke-width="2" fill="none"/>
+                            <defs>
+                                <linearGradient id="grad3" x1="8" y1="8" x2="32" y2="32">
+                                    <stop offset="0%" stop-color="#10B981"/>
+                                    <stop offset="100%" stop-color="#06B6D4"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Advanced Filtering</h3>
+                    <p class="feature-description">
+                        Filter by altitude, angular size, object type, sky quadrant, and moon separation. Find the perfect target for tonight's conditions in seconds.
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M10 15L20 5L30 15M10 25L20 35L30 25" stroke="url(#grad4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M15 20H25" stroke="url(#grad4)" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="grad4" x1="10" y1="5" x2="30" y2="35">
+                                    <stop offset="0%" stop-color="#F59E0B"/>
+                                    <stop offset="100%" stop-color="#EF4444"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Real-Time Ephemeris</h3>
+                    <p class="feature-description">
+                        Powered by a high-precision astronomy engine, track transit times, altitude paths, and optimal visibility windows for any celestial object.
+                    </p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="8" y="12" width="24" height="16" rx="2" stroke="url(#grad5)" stroke-width="2" fill="none"/>
+                            <circle cx="14" cy="8" r="3" stroke="url(#grad5)" stroke-width="2" fill="none"/>
+                            <path d="M18 8H32M32 8V22" stroke="url(#grad5)" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="grad5" x1="8" y1="8" x2="32" y2="28">
+                                    <stop offset="0%" stop-color="#8B5CF6"/>
+                                    <stop offset="100%" stop-color="#06B6D4"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">AR Horizon Scanner</h3>
+                    <p class="feature-description">
+                        Map your local horizon including trees, buildings, and terrain. Know exactly when targets will clear obstructions throughout the night.
+                    </p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 5L25 15L35 17L27 25L29 35L20 30L11 35L13 25L5 17L15 15L20 5Z" stroke="url(#grad6)" stroke-width="2" fill="none"/>
+                            <circle cx="20" cy="18" r="4" stroke="url(#grad6)" stroke-width="2" fill="none"/>
+                            <defs>
+                                <linearGradient id="grad6" x1="5" y1="5" x2="35" y2="35">
+                                    <stop offset="0%" stop-color="#EC4899"/>
+                                    <stop offset="100%" stop-color="#F59E0B"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Personalized Lists</h3>
+                    <p class="feature-description">
+                        Track captured objects and maintain a priority wishlist. The app adapts to your progress, highlighting your goals and filtering completed projects.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planning Section -->
+    <section id="planning" class="planning">
+        <div class="container">
+            <div class="planning-content">
+                <div class="planning-text">
+                    <span class="section-badge">Visual Planning</span>
+                    <h2 class="section-title">Plan with Precision, Shoot with Confidence</h2>
+                    <p class="section-description">
+                        Asteria transforms abstract planning into visual reality. See your exact field of view overlaid on an interactive star chart, complete with real-time object paths and altitude graphs.
+                    </p>
+
+                    <div class="planning-features">
+                        <div class="planning-feature">
+                            <div class="planning-feature-icon">✓</div>
+                            <div class="planning-feature-content">
+                                <h4>Interactive Star Charts</h4>
+                                <p>Pan, zoom, and explore the night sky with fluid, responsive charts showing thousands of deep-sky objects.</p>
+                            </div>
+                        </div>
+
+                        <div class="planning-feature">
+                            <div class="planning-feature-icon">✓</div>
+                            <div class="planning-feature-content">
+                                <h4>Equipment-Specific Framing</h4>
+                                <p>Input your camera sensor and telescope specs to see your exact field of view for any target.</p>
+                            </div>
+                        </div>
+
+                        <div class="planning-feature">
+                            <div class="planning-feature-icon">✓</div>
+                            <div class="planning-feature-content">
+                                <h4>Altitude Timeline</h4>
+                                <p>Visualize target altitude throughout the night to plan your shooting sequence and maximize observing time.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="planning-visual">
+                    <div class="planning-mockup">
+                        <div class="planning-screen">
+                            <div class="planning-sky-chart">
+                                <div class="planning-grid"></div>
+                                <div class="planning-objects">
+                                    <div class="planning-object" style="top: 30%; left: 40%;"></div>
+                                    <div class="planning-object" style="top: 60%; left: 70%;"></div>
+                                    <div class="planning-object" style="top: 45%; left: 25%;"></div>
+                                    <div class="planning-object" style="top: 70%; left: 50%;"></div>
+                                </div>
+                                <div class="planning-fov-box"></div>
+                            </div>
+                            <div class="planning-timeline">
+                                <div class="timeline-graph"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AR Features Section -->
+    <section id="ar" class="ar-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Augmented Reality</span>
+                <h2 class="section-title">Bridge Digital Planning and Physical Reality</h2>
+                <p class="section-subtitle">Revolutionary AR tools that solve the hardest challenges in landscape astrophotography.</p>
+            </div>
+
+            <div class="ar-features">
+                <!-- AR Feature 1 -->
+                <div class="ar-feature">
+                    <div class="ar-visual">
+                        <div class="ar-mockup">
+                            <div class="ar-overlay">
+                                <div class="ar-horizon-line"></div>
+                                <div class="ar-crosshair"></div>
+                                <div class="ar-info-badge">Azimuth: 285° | Alt: 15°</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ar-text">
+                        <h3>Custom Horizon Scanner</h3>
+                        <p>
+                            Use your device's camera to map your local horizon with precision. Simply pan across your observing site, and Asteria automatically records altitude and azimuth data at each point.
+                        </p>
+                        <ul class="ar-list">
+                            <li>Point and tap to capture horizon points</li>
+                            <li>Save named profiles for multiple locations</li>
+                            <li>See obstructions overlaid on your sky charts</li>
+                            <li>Know exactly when targets clear terrain</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- AR Feature 2 -->
+                <div class="ar-feature ar-feature-reverse">
+                    <div class="ar-text">
+                        <h3>Foreground Alignment Calculator</h3>
+                        <p>
+                            The most powerful feature for landscape astrophotography. Drop a pin on a landmark, select a celestial target and time, and Asteria calculates exactly where you need to stand to achieve perfect alignment.
+                        </p>
+                        <ul class="ar-list">
+                            <li>Solve complex geodetic calculations instantly</li>
+                            <li>See a line on the map showing all possible shooting positions</li>
+                            <li>Plan iconic shots like the Moon rising over landmarks</li>
+                            <li>Powered by advanced spherical trigonometry</li>
+                        </ul>
+                    </div>
+                    <div class="ar-visual">
+                        <div class="ar-mockup ar-map-mockup">
+                            <div class="ar-map">
+                                <div class="ar-pin"></div>
+                                <div class="ar-alignment-line"></div>
+                                <div class="ar-camera-marker"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dark Mode UI Section -->
+    <section class="dark-ui-section">
+        <div class="container">
+            <div class="dark-ui-content">
+                <div class="dark-ui-visual">
+                    <div class="dark-ui-mockup">
+                        <div class="dark-ui-screen">
+                            <div class="dark-ui-header"></div>
+                            <div class="dark-ui-content-area">
+                                <div class="dark-ui-card"></div>
+                                <div class="dark-ui-card"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="dark-ui-text">
+                    <span class="section-badge">Night Vision Optimized</span>
+                    <h2 class="section-title">Designed for the Field</h2>
+                    <p class="section-description">
+                        Every pixel is crafted for nighttime use. Deep red and gray palettes preserve your dark-adapted vision, while large touch targets ensure usability even with gloves.
+                    </p>
+                    <div class="dark-ui-features">
+                        <div class="dark-ui-feature">
+                            <span class="dark-ui-feature-icon">🌙</span>
+                            <span>Dark mode first design</span>
+                        </div>
+                        <div class="dark-ui-feature">
+                            <span class="dark-ui-feature-icon">🔴</span>
+                            <span>Red light preservation</span>
+                        </div>
+                        <div class="dark-ui-feature">
+                            <span class="dark-ui-feature-icon">👆</span>
+                            <span>Touch-optimized controls</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="download" class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-badge">
+                    <span>Coming Soon</span>
+                </div>
+                <h2 class="cta-title">Ready to Transform Your Astrophotography?</h2>
+                <p class="cta-subtitle">
+                    Join the waitlist to be among the first to experience the future of astrophotography planning.
+                </p>
+                <form class="cta-form">
+                    <input type="email" placeholder="Enter your email" class="cta-input" required>
+                    <button type="submit" class="btn btn-primary">
+                        <span>Join Waitlist</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+                <p class="cta-note">Early access for iOS and Android. No spam, ever.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-icon">✦</span>
+                        <span class="logo-text">Asteria</span>
+                    </div>
+                    <p class="footer-tagline">Your creative partner for the night sky</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#planning">Planning Tools</a></li>
+                            <li><a href="#ar">AR Features</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">Documentation</a></li>
+                            <li><a href="#">Tutorials</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="#">Twitter</a></li>
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Asteria. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
